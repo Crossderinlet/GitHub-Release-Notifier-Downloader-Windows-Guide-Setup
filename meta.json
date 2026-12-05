@@ -1,0 +1,21 @@
+{
+  "repo": "github-release-notifier-downloader-windows-guide-setup",
+  "product": "GitHub Release Notifier Downloader Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "github-release-notifier-downloader",
+    "github-release-notifier-downloader-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "GitHub Release Notifier Downloader Windows Guide Setup"
+}
